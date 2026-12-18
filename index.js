@@ -20,6 +20,8 @@ app.get("/api/me", verifyJWT, (req, res) => {
   res.send(req.user);
 });
 
+app.use("/api/donation-requests", require("./routes/donationRequests"));
+
 app.listen(port, () => {
   console.log(`Server running on port ${port}`);
 });
