@@ -21,6 +21,7 @@ app.get("/api/me", verifyJWT, (req, res) => {
 });
 
 app.use("/api/donation-requests", require("./routes/donationRequests"));
+app.use("/api/stats", require("./routes/stats"));
 
 app.listen(port, () => {
   console.log(`Server running on port ${port}`);
