@@ -21,6 +21,7 @@ app.get("/api/me", verifyJWT, (req, res) => {
 });
 
 app.use("/api/donation-requests", require("./routes/donationRequests"));
+app.use("/api/stats/charts", require("./routes/charts"));
 app.use("/api/stats", require("./routes/stats"));
 app.use("/api/users", require("./routes/users"));
 app.use("/api/funding", require("./routes/funding"));
