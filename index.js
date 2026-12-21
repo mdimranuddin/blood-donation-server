@@ -28,6 +28,10 @@ app.use("/api/funding", require("./routes/funding"));
 app.use("/api/chatbot", require("./routes/chatbot"));
 app.use("/api/donors", require("./routes/donors"));
 
-app.listen(port, () => {
-  console.log(`Server running on port ${port}`);
-});
+if (!process.env.VERCEL) {
+  app.listen(port, () => {
+    console.log(`Server running on port ${port}`);
+  });
+}
+
+module.exports = app;
