@@ -4,7 +4,7 @@ REST API for HEMORA, a blood donation platform for Bangladesh.
 
 ## Live URL
 
-Coming soon
+https://blood-donation-server-black-three.vercel.app
 
 Client repository: https://github.com/mdimranuddin/blood-donation-client
 
