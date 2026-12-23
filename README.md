@@ -77,27 +77,33 @@ Node.js, Express.js, MongoDB Atlas, Stripe, Google Gemini API, deployed on Verce
 ## 🔑 Environment Variables
 
 Create a `.env` file (values are never committed):
+
+~~~
 PORT=5000
 CLIENT_URL=http://localhost:3000
 MONGODB_URI=
 STRIPE_SECRET_KEY=
 GEMINI_API_KEY=
 GEMINI_MODEL=gemini-3.5-flash-lite
+~~~
 
 ## 🚀 Run Locally
 
-```bash
+~~~bash
 git clone https://github.com/mdimranuddin/blood-donation-server.git
 cd blood-donation-server
 npm install
 node index.js
-```
+~~~
 
 ## 🗂️ Project Structure
-config/ database connection
-middleware/ JWT and role checks
-routes/ donation requests, users, stats, charts, funding, donors, chatbot
-scripts/ admin helper scripts
+
+~~~
+config/       database connection
+middleware/   JWT and role checks
+routes/       donation requests, users, stats, charts, funding, donors, chatbot
+scripts/      admin helper scripts
+~~~
 
 ## 👨‍💻 Author
 
